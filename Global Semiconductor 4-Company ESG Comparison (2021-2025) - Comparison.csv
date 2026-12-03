@@ -1,0 +1,60 @@
+Global Semiconductor 4-Company ESG Comparison: TSMC vs. Samsung DS vs. SK hynix vs. Micron (2021 - 2025),,,,,,,,,,
+"All units standardized to TSMC units (MTCO2-e, GWh, million m3, metric tons, %). Micron 2024-2025 = FY2024-FY2025 (SR 2025 & 2026).",,,,,,,,,,
+Issues,Key Indicators,Company,Unit,2021,2022,2023,2024,2025,21->24 Chg,21->25 Chg
+Climate and Energy,Total GHG Emissions (Scope 1+2 market-based),TSMC,MTCO2-e,"10,304,344","11,558,554","11,783,418","12,783,269","13,327,087",+24.1%,+29.3%
+Climate and Energy,Total GHG Emissions (Scope 1+2 market-based),Samsung DS,MTCO2-e,"15,610,000","14,687,000","12,978,000","14,546,000","13,814,000",-6.8%,-11.5%
+Climate and Energy,Total GHG Emissions (Scope 1+2 market-based),SK hynix,MTCO2-e,"7,638,465","7,173,550","5,415,283","5,502,136","5,555,285",-28.0%,-27.3%
+Climate and Energy,Total GHG Emissions (Scope 1+2 market-based),Micron,MTCO2-e,"7,147,209","7,610,655","6,836,634","6,576,978","6,101,940",-8.0%,-14.6%
+Climate and Energy,Scope 1 Emissions,TSMC,MTCO2-e,"2,151,937","2,018,789","1,596,031","1,825,872","2,196,516",-15.2%,+2.1%
+Climate and Energy,Scope 1 Emissions,Samsung DS,MTCO2-e,"7,341,000","5,718,000","3,522,000","4,489,000","4,390,000",-38.9%,-40.2%
+Climate and Energy,Scope 1 Emissions,SK hynix,MTCO2-e,"2,628,921","2,942,757","2,338,090","3,762,584","4,250,526",+43.1%,+61.7%
+Climate and Energy,Scope 1 Emissions,Micron,MTCO2-e,"3,340,004","3,478,449","2,698,572","2,574,449","2,280,963",-22.9%,-31.7%
+Climate and Energy,Scope 2 Emissions (market-based),TSMC,MTCO2-e,"8,152,497","9,539,765","10,187,387","10,957,397","11,130,571",+34.4%,+36.5%
+Climate and Energy,Scope 2 Emissions (market-based),Samsung DS,MTCO2-e,"8,269,000","8,969,000","9,456,000","10,058,000","9,424,000",+21.6%,+14.0%
+Climate and Energy,Scope 2 Emissions (market-based),SK hynix,MTCO2-e,"5,009,544","4,230,793","3,077,193","1,739,552","1,304,759",-65.3%,-74.0%
+Climate and Energy,Scope 2 Emissions (market-based),Micron,MTCO2-e,"3,807,204","4,132,206","4,138,062","4,002,529","3,820,977",+5.1%,+0.4%
+Climate and Energy,Scope 3 Emissions,TSMC,MTCO2-e,"6,049,256","7,429,158","7,616,655","8,223,173","36,299,005",+35.9%,+500.1%
+Climate and Energy,Scope 3 Emissions,Samsung DS,MTCO2-e,,"15,910,000","16,379,000","17,948,000","20,056,000",,
+Climate and Energy,Scope 3 Emissions,SK hynix,MTCO2-e,"3,432,777","3,537,388","2,951,027","3,754,842","4,380,892",+9.4%,+27.6%
+Climate and Energy,Scope 3 Emissions,Micron,MTCO2-e,,,,,,,
+Climate and Energy,Total Energy Consumption,TSMC,GWh,"19,192.0","22,423.0","24,775.0","27,477.0","30,988.0",+43.2%,+61.5%
+Climate and Energy,Total Energy Consumption,Samsung DS,GWh,"27,926.0","30,850.0","32,384.0","34,592.0","36,081.0",+23.9%,+29.2%
+Climate and Energy,Total Energy Consumption,SK hynix,GWh,"28,766.6","30,246.5","29,300.8","29,680.2","30,390.2",+3.2%,+5.6%
+Climate and Energy,Total Energy Consumption,Micron,GWh,"10,020.1","11,140.0","11,388.9","11,792.8","12,428.6",+17.7%,+24.0%
+Climate and Energy,Renewable Energy Consumption,TSMC,GWh,"1,671.0","2,191.0","2,592.0","3,612.0","5,781.0",+116.2%,+246.0%
+Climate and Energy,Renewable Energy Consumption,Samsung DS,GWh,"4,722.0","5,849.0","6,569.0","7,184.0","7,962.0",+52.1%,+68.6%
+Climate and Energy,Renewable Energy Consumption,SK hynix,GWh,440.0,"3,572.0","3,606.0","3,779.0","4,253.0",+758.9%,+866.6%
+Climate and Energy,Renewable Energy Consumption,Micron,GWh,0.6,200.4,393.8,783.9,"1,261.4",+130550.0%,+210135.7%
+Climate and Energy,Renewable Energy Share,TSMC,%,9.2%,10.4%,11.2%,14.1%,20.1%,+4.9%,+10.9%
+Climate and Energy,Renewable Energy Share,Samsung DS,%,20.9%,23.2%,24.3%,24.8%,26.2%,+3.9%,+5.3%
+Climate and Energy,Renewable Energy Share,SK hynix,%,4.0%,29.6%,30.0%,29.9%,31.0%,+25.9%,+27.0%
+Climate and Energy,Renewable Energy Share,Micron,%,0.0%,2.0%,4.0%,9.0%,13.0%,+9.0%,+13.0%
+Water Stewardship,Water Withdrawal,TSMC,million m3,82.8,105.0,113.6,128.7,149.9,+55.4%,+81.0%
+Water Stewardship,Water Withdrawal,Samsung DS,million m3,144.3,154.0,160.1,169.6,179.0,+17.5%,+24.0%
+Water Stewardship,Water Withdrawal,SK hynix,million m3,103.8,111.6,106.5,113.0,117.0,+8.9%,+12.7%
+Water Stewardship,Water Withdrawal,Micron,million m3,53.6,58.3,56.1,58.2,62.0,+8.6%,+15.7%
+Water Stewardship,Water Reuse / Saving Volume,TSMC,million m3,186.3,215.7,286.4,284.6,318.9,+52.8%,+71.2%
+Water Stewardship,Water Reuse / Saving Volume,Samsung DS,million m3,90.0,113.1,119.4,125.3,131.3,+39.2%,+45.9%
+Water Stewardship,Water Reuse / Saving Volume,SK hynix,million m3,47.6,47.9,58.1,64.7,73.6,+35.9%,+54.6%
+Water Stewardship,Water Reuse / Saving Volume,Micron,million m3,62.0,84.4,84.8,87.2,103.4,+40.6%,+66.8%
+Water Stewardship,Water Recycling / Reuse Rate,TSMC,%,85.4%,85.7%,90.3%,88.1%,86.2%,+2.7%,+0.8%
+Water Stewardship,Water Recycling / Reuse Rate,Samsung DS,%,,,,,,,
+Water Stewardship,Water Recycling / Reuse Rate,SK hynix,%,36.0%,35.0%,40.0%,41.0%,43.0%,+5.0%,+7.0%
+Water Stewardship,Water Recycling / Reuse Rate,Micron,%,54.0%,65.0%,66.0%,66.0%,71.0%,+12.0%,+17.0%
+Circular Resources,Total Waste Generated,TSMC,metric tons,"674,703","744,019","656,841","789,208","902,232",+17.0%,+33.7%
+Circular Resources,Total Waste Generated,Samsung DS,metric tons,"976,513","1,083,504","1,007,598","1,026,835","1,061,839",+5.2%,+8.7%
+Circular Resources,Total Waste Generated,SK hynix,metric tons,"504,859","590,346","504,895","569,242","615,779",+12.8%,+22.0%
+Circular Resources,Total Waste Generated,Micron,metric tons,"223,477","233,712","195,564","232,861","287,473",+4.2%,+28.6%
+Circular Resources,Hazardous Waste Generated,TSMC,metric tons,"339,623","401,215","371,236","445,152","513,279",+31.1%,+51.1%
+Circular Resources,Hazardous Waste Generated,Samsung DS,metric tons,"363,601","425,701","381,171","387,365","395,395",+6.5%,+8.7%
+Circular Resources,Hazardous Waste Generated,SK hynix,metric tons,"354,191","404,739","337,275","371,047","396,916",+4.8%,+12.1%
+Circular Resources,Hazardous Waste Generated,Micron,metric tons,"149,848","150,286","131,201","141,059","171,348",-5.9%,+14.3%
+Circular Resources,Waste Recycling / Recovery Rate,TSMC,%,95.0%,96.0%,96.0%,97.0%,98.0%,+2.0%,+3.0%
+Circular Resources,Waste Recycling / Recovery Rate,Samsung DS,%,97.0%,97.0%,98.0%,99.0%,99.0%,+2.0%,+2.0%
+Circular Resources,Waste Recycling / Recovery Rate,SK hynix,%,99.5%,99.7%,99.1%,99.8%,99.8%,+0.3%,+0.3%
+Circular Resources,Waste Recycling / Recovery Rate,Micron,%,90.0%,93.0%,94.0%,95.0%,96.0%,+5.0%,+6.0%
+,,,,,,,,,,
+Methodology Notes:,1) Rate metrics show percentage-point (pp) change in Col J/K; absolute quantities show relative % change.,,,,,,,,,
+,"2) SK hynix Total Energy (GWh) is converted from GJ (÷ 3,600), reflecting Korean primary-energy factor (~9.6 GJ/MWh), so direct cross-company comparison is cleaner using Electricity or GHG.",,,,,,,,,
+,"3) Water Reuse/Saving: TSMC = Total water saving; Samsung DS & SK hynix = Water reuse; Micron = Water reuse, recycle & restoration.",,,,,,,,,
+,4) Samsung Electronics uses DS Division (Semiconductor) figures for apples-to-apples comparison. Full corporate E/S/G records are in Raw_Long_All.,,,,,,,,,
